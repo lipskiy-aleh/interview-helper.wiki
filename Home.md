@@ -7,7 +7,7 @@
 * HR specialist
 * Interviewer
 
-Full description of security policy in application [here](Security.md)
+Full description of security policy in application [here](https://github.com/lipskiy-aleh/interview-helper/wiki/Security.md)
 
 ## Pages
 * User profile
@@ -17,7 +17,7 @@ Full description of security policy in application [here](Security.md)
 * Interview maker
 * Interview template
   * List of exist interview templates
-  * [Template view](Pages/Interview-template-editor.md)
+  * [Template view](https://github.com/lipskiy-aleh/interview-helper/wiki/Pages/Interview-template-editor.md)
   * Editor for template (create new ot modified exist)
 * Questions/problems/tasks
   * List
