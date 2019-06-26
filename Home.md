@@ -7,6 +7,8 @@
 * HR specialist
 * Interviewer
 
+Full description of security policy in application [here]()
+
 ## Pages
 * User profile
 * Candidate
@@ -15,7 +17,7 @@
 * Interview maker
 * Interview template
   * List of exist interview templates
-  * Template view
+  * [Template view]('./Pages/Interview-template-editor.md')
   * Editor for template (create new ot modified exist)
 * Questions/problems/tasks
   * List
